@@ -1,29 +1,24 @@
-# Sunset Sprint Karts
+# Lantern Bay Kart GP
 
-An original top-down kart racer built for the make.fun "Make the best kart racer game" bounty.
+[![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/Xie822jl/Qeer-/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/Xie822jl/Qeer-/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
 
-## Play
-Open `game/index.html` in a desktop browser (no network, no build step), or serve the folder:
-`python3 -m http.server` then visit `/game/`.
+An original top-down kart racer built for the make.fun bounty
+[Make the best kart racer game](https://make.fun/bounty/best-kart-racer-game-20261222-1600).
 
-- **Drive:** WASD or Arrow Keys
-- **Use item:** SPACE (or click)
-- **Pause:** P · **Mute:** M · **Start / restart:** ENTER or click
+Eight karts race three laps around a lantern-lit harbour circuit at dusk.
+Grab item boxes for a Lantern Boost, a Bubble Guard shield, a Slick Tin to
+drop behind you, or a Magnet Draft surge. Live standings, a lap counter, a
+minimap, a speedometer and a full results screen are all in the single
+static file under `game/` — no network requests, runs offline in desktop
+Chrome.
 
-8 karts on a starting grid, 3 laps around a sunset park circuit, 7 AI rivals,
-item boxes on the racing line (Rocket Soda boost, Slip Peel hazard, Bubble Shield,
-Turbo Berry), live standings, lap counter, minimap, speedometer, countdown start
-and a full results screen. Grass slows you down — stay on the asphalt.
+Controls: WASD or arrow keys to drive, SPACE to use your item, P pause,
+R restart, M mute. Click START RACE or press ENTER.
 
-## Entry layout
-- `main.ts` — Node 22 entry point; copies `game/` and `screenshots/` to `/output`
-  (or `$MAKEFUN_OUTPUT_DIR`) and writes `dossier.json` via `vendor/makefun-game.ts`.
-- `game/index.html` — the whole game, single file, zero network requests.
-- `screenshots/` — 4 real renders (1280×720): title/grid, racing with boost,
-  item pickup with shield, victory results.
-- `vendor/makefun-game.ts` — copied unchanged from the competition kit.
+Run the handover program with Node 22:
 
-Run locally: `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts`
+    mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
-## License
-MIT — see LICENSE.
+MIT licensed; see LICENSE.
